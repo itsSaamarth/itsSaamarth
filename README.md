@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./Cowboy%20Bebop%20Smoking%20GIF.gif" width="750" />
+  <img src="./Cowboy%20Bebop%20Eating%20GIF.gif" width="750" />
 </div>
 
 <br/>
