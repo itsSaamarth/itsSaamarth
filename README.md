@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./Cowboy%20Bebop%20Eating%20GIF.gif" width="750" />
+  <img src="./https://github.com/itsSaamarth/itsSaamarth/blob/9df6eca78c5a5a922fe66e6b16fffc827347fa29/Cowboy%20Bebop%20Drinking%20GIF%20by%20Adult%20Swim.gif" width="750" />
 </div>
 
 <br/>
